@@ -1,0 +1,25 @@
+# Department of Science and Technology (DOST)
+
+> Redesigned landing page for the official science and technology portal of the Philippines: scholarships, research grants, weather and hazard advisories, and flagship DOST programs. Impact figures on the page are placeholders, not official statistics.
+
+## Page sections
+
+- [Quick Services](https://dost-redesign.vercel.app/#quick-services): scholarships, research grants, weather and hazards, MSME services
+- [Featured Programs](https://dost-redesign.vercel.app/#programs): S4CP, SETUP, CEST, and R&D programs
+- [News and Advisories](https://dost-redesign.vercel.app/#news): announcements, research updates, public advisories
+- [Resources](https://dost-redesign.vercel.app/#resources): Philippine Journal of Science, Science.ph, HNRDA
+- [National Science & Safety Information](https://dost-redesign.vercel.app/#safety): PAGASA and PHIVOLCS monitoring
+- [DOST Impact](https://dost-redesign.vercel.app/#impact): placeholder impact figures
+
+## Official DOST portals
+
+- [DOST](https://www.dost.gov.ph): main DOST website
+- [DOST Transparency](https://dost.gov.ph/transparency): Transparency Seal and Citizen's Charter
+- [DOST-SEI](https://sei.dost.gov.ph): S&T scholarships
+- [DOST-PAGASA](https://www.pagasa.dost.gov.ph): weather and flood advisories
+- [DOST-PHIVOLCS](https://www.phivolcs.dost.gov.ph): earthquake, tsunami and volcano bulletins
+- [DOST-PCIEERD](https://pcieerd.dost.gov.ph/): industry, energy and emerging technology R&D council
+- [Philippine Journal of Science](https://philjournalsci.dost.gov.ph): peer-reviewed research
+- [Science.ph](https://science.ph): science news and learning resources
+- [DOST Sitemap](https://dost.gov.ph/sitemap.html)
+- [DOST Accessibility Statement](https://dost.gov.ph/accessibility-features.html)

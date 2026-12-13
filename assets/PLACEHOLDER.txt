@@ -1,0 +1,7 @@
+Drop your 5 exported JPGs here with these exact names:
+  lab.jpg      (hero left panel)
+  field.jpg    (hero top-right panel + CEST card)
+  weather.jpg  (hero bottom-right panel + R&D card)
+  s4cp.jpg     (S4CP card)
+  setup.jpg    (SETUP card)
+Recommended: 16:9, 640x360 or larger, optimized under ~60 KB each.
